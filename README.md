@@ -15,8 +15,5 @@ Also copy paste for the AltSource:
  <a href="https://github.com/Justavmguy/StarCatcher/releases/tag/v1.2">
    <img src="https://img.shields.io/badge/INSTALL-STARCATCHER-green" alt="Install" />
    </a>
- <a href="altstore://github.com/Justavmguy.github.io/StarCatcher/source.json">
-   <img src+"https://img.shields.io/badge/AltSource-brightgreen" alt="AltSource" />
- </a>
 </p>
 </div>
