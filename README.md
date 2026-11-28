@@ -8,7 +8,7 @@ altstore://source?url=https://github.com/Justavmguy/StarCatcher/source.json
 
 <p>
  <a href="https://github.com/Justavmguy/StarCatcher/releases/tag/v1.2">
-   <img src="https://img.shields.io/badge/INSTALL_STARCATCHER-green" alt="Install" />
+   <img src="https://img.shields.io/badge/INSTALL-STARCATCHER-green" alt="Install" />
    </a>
  </p>
 </div>
