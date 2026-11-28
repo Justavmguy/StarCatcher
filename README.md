@@ -1,5 +1,11 @@
-# StarCatcher
-An iOS game/AltSource
+## StarCatcher - An iOS game
+
+
+<div align="center">
+ <img src="./StarCatcher.png" alt="Logo" width="140" />
+</div>
+
+
 StarCatcher is a game made with AI, specifically Gemini. This isn’t really meant for other people. It’s really a personal project, but you may try it.
 Also copy paste for the AltSource: 
 
