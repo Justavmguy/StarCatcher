@@ -26,3 +26,7 @@ Windows:
 ```powershell
 winget install --id Git.Git -e --source winget
 ```
+And then
+```powershell
+git clone https://github.com/Justavmguy/StarCatcher
+```
