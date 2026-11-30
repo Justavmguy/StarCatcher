@@ -1,6 +1,5 @@
 ## StarCatcher - An iOS game
 
-
 <div align="center">
  <img src="./StarCatcher.png" alt="Logo" width="140" />
 </div>
@@ -17,3 +16,13 @@ Also copy paste for the AltSource:
    </a>
 </p>
 </div>
+
+
+You can clone this with git on macOS and Linux by running:
+```zsh
+git clone https://github.com/Justavmguy/StarCatcher
+```
+Windows:
+```powershell
+winget install --id Git.Git -e --source winget
+```
