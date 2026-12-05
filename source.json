@@ -10,11 +10,11 @@
   "apps": [
     {
       "name": "StarCatcher",
-      "bundleIdentifier": "com.Justavmguy.StarCatcher",
+      "bundleIdentifier": "com.Justavmguy.StarCatcher.source",
       "developerName": "Justavmguy",
-      "subtitle": "Catch the stars on iOS",
+      "subtitle": "StarCatcher, finally an AltSource.",
       "localizedDescription": "StarCatcher for iOS.",
-      "iconURL": "https://raw.githubusercontent.com/Justavmguy/StarCatcher/main/star-key.png",
+      "iconURL": "https://raw.githubusercontent.com/Justavmguy/StarCatcher/main/StarCatcher.png",
       "tintColor": "#FC6480",
       "category": "games",
       "screenshots": [],
