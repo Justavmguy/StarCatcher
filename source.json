@@ -5,6 +5,7 @@
   "website": "https://github.com/Justavmguy/StarCatcher",
   "tintColor": "#ED4A4F",
   "featuredApps": [
+    "com.Justavmguy.StarCatcher.source",
     "com.Justavmguy.StarCatcher"
   ],
   "apps": [
