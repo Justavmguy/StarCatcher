@@ -57,7 +57,7 @@
       "caption": "The UI is back to the classic look, and there are skins now, plus a menu to pick them. Update to v1.3 to try them out!",
       "date": "2026-12-05T00:54:40Z",
       "tintColor": "#FC6480",
-      "imageURL": "https://raw.githubusercontent.com/Justavmguy/StarCatcher/main/SCDark.png",
+      "imageURL": "https://raw.githubusercontent.com/Justavmguy/StarCatcher/main/StarCatcher.png",
       "appID": "com.Justavmguy.StarCatcher",
       "notify": true
     },
@@ -67,7 +67,7 @@
       "caption": "StarCatcher got a complete visual redesign in v1.2. Head to the Versions tab to grab it.",
       "date": "2026-11-28T22:40:00Z",
       "tintColor": "#FC6480",
-      "imageURL": "https://raw.githubusercontent.com/Justavmguy/StarCatcher/main/SCClear.png",
+      "imageURL": "https://raw.githubusercontent.com/Justavmguy/StarCatcher/main/StarCatcher.png",
       "appID": "com.Justavmguy.StarCatcher"
     },
     {
