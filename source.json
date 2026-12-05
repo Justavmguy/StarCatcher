@@ -58,7 +58,7 @@
       "date": "2026-12-05T00:54:40Z",
       "tintColor": "#FC6480",
       "imageURL": "https://raw.githubusercontent.com/Justavmguy/StarCatcher/main/StarCatcher.png",
-      "appID": "com.Justavmguy.StarCatcher",
+      "appID": "com.Justavmguy.StarCatcher.source",
       "notify": true
     },
     {
@@ -68,7 +68,7 @@
       "date": "2026-11-28T22:40:00Z",
       "tintColor": "#FC6480",
       "imageURL": "https://raw.githubusercontent.com/Justavmguy/StarCatcher/main/StarCatcher.png",
-      "appID": "com.Justavmguy.StarCatcher"
+      "appID": "com.Justavmguy.StarCatcher.source"
     },
     {
       "identifier": "starcatcher-v1.1-release",
@@ -77,7 +77,7 @@
       "date": "2026-11-24T01:04:56Z",
       "tintColor": "#FC6480",
       "imageURL": "https://raw.githubusercontent.com/Justavmguy/StarCatcher/main/StarCatcher.png",
-      "appID": "com.Justavmguy.StarCatcher"
+      "appID": "com.Justavmguy.StarCatcher.source"
     }
   ]
 }
