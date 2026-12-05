@@ -15,7 +15,7 @@
       "subtitle": "StarCatcher, finally an AltSource.",
       "localizedDescription": "StarCatcher for iOS.",
       "iconURL": "https://raw.githubusercontent.com/Justavmguy/StarCatcher/main/StarCatcher.png",
-      "tintColor": "#FC6480",
+      "tintColor": "#C9405E",
       "category": "games",
       "screenshots": [],
       "versions": [
@@ -56,7 +56,7 @@
       "title": "v1.3 — Skins and a Menu",
       "caption": "The UI is back to the classic look, and there are skins now, plus a menu to pick them. Update to v1.3 to try them out!",
       "date": "2026-12-05T00:54:40Z",
-      "tintColor": "#FC6480",
+      "tintColor": "#C9405E",
       "imageURL": "https://raw.githubusercontent.com/Justavmguy/StarCatcher/main/StarCatcher.png",
       "appID": "com.Justavmguy.StarCatcher.source",
       "notify": true
@@ -66,7 +66,7 @@
       "title": "v1.2 — Complete Redesign",
       "caption": "StarCatcher got a complete visual redesign in v1.2. Head to the Versions tab to grab it.",
       "date": "2026-11-28T22:40:00Z",
-      "tintColor": "#FC6480",
+      "tintColor": "#C9405E",
       "imageURL": "https://raw.githubusercontent.com/Justavmguy/StarCatcher/main/StarCatcher.png",
       "appID": "com.Justavmguy.StarCatcher.source"
     },
@@ -75,7 +75,7 @@
       "title": "v1.1 — New Icons",
       "caption": "v1.1 freshens things up with new icons across the app.",
       "date": "2026-11-24T01:04:56Z",
-      "tintColor": "#FC6480",
+      "tintColor": "#C9405E",
       "imageURL": "https://raw.githubusercontent.com/Justavmguy/StarCatcher/main/StarCatcher.png",
       "appID": "com.Justavmguy.StarCatcher.source"
     }
