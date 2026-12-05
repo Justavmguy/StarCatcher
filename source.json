@@ -15,17 +15,33 @@
       "subtitle": "Catch the stars on iOS",
       "localizedDescription": "StarCatcher for iOS.",
       "iconURL": "https://raw.githubusercontent.com/Justavmguy/StarCatcher/main/star-key.png",
-      "tintColor": "#007AGF",
+      "tintColor": "#007ABF",
       "category": "games",
       "screenshots": [],
       "versions": [
         {
           "version": "1.1",
           "buildVersion": "1",
-          "date": "2026-11-23",
+          "date": "2026-11-24T01:04:56Z",
           "localizedDescription": "Added icons.",
           "downloadURL": "https://github.com/Justavmguy/StarCatcher/releases/download/v1.1/StarCatcher-v1.1.ipa",
           "size": 5604178
+        },
+        {
+          "version": "1.2",
+          "buildVersion": "1",
+          "date": "2026-11-28T22:40:00Z",
+          "localizedDescription": "Complete redesign.",
+          "downloadURL": "https://github.com/Justavmguy/StarCatcher/releases/download/v1.2/StarCatcher.ipa",
+          "size": 5642642
+        },
+        {
+          "version": "1.3",
+          "buildVersion": "1",
+          "date": "2026-12-05T00:54:40Z",
+          "localizedDescription": "Added skins and a menu.",
+          "downloadURL": "https://github.com/Justavmguy/StarCatcher/releases/download/v1.3/StarCatcher-v1.3.ipa",
+          "size": 927025
         }
       ],
       "appPermissions": {
