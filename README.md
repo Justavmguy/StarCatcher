@@ -2,6 +2,8 @@
 
 <div align="center">
  <img src="./StarCatcher.png" alt="Logo" width="140" />
+ <img src="./SCDark.png" alt="logodark" width="140" />
+ <img src="./SCClear.png" alt="logoclear" width="140" />
 </div>
 
 
